@@ -21,15 +21,15 @@ const ProductCard = ({ product }: ProductCardProps) => {
         />
       </div>
 
-      <div className="space-y-1">
-        <h3 className="font-serif text-lg group-hover:text-accent transition-colors">
+      <div className="space-y-1 sm:space-y-1.5">
+        <h3 className="font-serif text-base sm:text-lg group-hover:text-accent transition-colors line-clamp-2">
           {product.name}
         </h3>
-        <p className="text-sm text-muted-foreground">{product.category}</p>
-        <p className="text-sm font-medium">{formatPrice(product.price)}</p>
+        <p className="text-xs sm:text-sm text-muted-foreground">{product.category}</p>
+        <p className="text-sm sm:text-base font-medium">{formatPrice(product.price)}</p>
         
         {product.new && (
-          <span className="inline-block text-xs uppercase tracking-wide text-accent">
+          <span className="inline-block text-xs uppercase tracking-wide text-accent mt-1">
             New Arrival
           </span>
         )}

@@ -64,11 +64,11 @@ export const NAV_ITEMS: NavItem[] = [
     href: '/bags',
   },
   {
-    name: 'LINEA ROSSA',
-    href: '/linea-rossa',
+    name: 'ETHNIC WEAR',
+    href: '/ethnic-wear',
   },
   {
-    name: 'FINE JEWELRY',
+    name: 'GOLD JEWELRY',
     href: '/jewelry',
   },
   {

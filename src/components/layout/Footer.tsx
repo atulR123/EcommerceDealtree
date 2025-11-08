@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-serif mb-4">DEALTREE</h3>
+            <h3 className="text-xl font-serif mb-4">DEALTREE</h3>
             <p className="text-sm text-gray-300 leading-relaxed">
               Crafting luxury fashion with timeless elegance and uncompromising quality since our inception.
             </p>
